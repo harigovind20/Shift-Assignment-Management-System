@@ -1,0 +1,8 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: shift-assignment-mongodb
+    ports: ["27017:27017"]
+    volumes: ["shift_mongo_data:/data/db"]
+volumes:
+  shift_mongo_data:
