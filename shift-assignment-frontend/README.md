@@ -94,5 +94,5 @@ Alternative without a proxy: set `VITE_API_BASE_URL=https://backend.example.com/
 `COOKIE_SECURE=true`, `COOKIE_SAME_SITE=None` and the frontend in `CORS_ALLOWED_ORIGINS` (some browsers block such third-party cookies).
 
 ## Live links
-- Frontend: _add after deployment_
-- Backend: _add after deployment_
+- Frontend: https://shift-assignment-management-system-self.vercel.app/
+- Backend: https://shift-assignment-management-system-ziid.onrender.com
