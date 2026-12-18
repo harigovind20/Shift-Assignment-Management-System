@@ -93,5 +93,5 @@ Some browsers block such third-party cookies; proxying `/api` through the fronte
 avoids that.
 
 ## Live links
-- Frontend: _add after deployment_
-- Backend: _add after deployment_
+- Frontend: https://shift-assignment-management-system-self.vercel.app/
+- Backend: https://shift-assignment-management-system-ziid.onrender.com
