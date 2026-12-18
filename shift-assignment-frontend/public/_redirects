@@ -1,0 +1,3 @@
+# Netlify: proxy /api to the backend, then fall back to the SPA. Replace YOUR-BACKEND-HOST.
+/api/*  https://YOUR-BACKEND-HOST/api/:splat  200
+/*      /index.html                           200
